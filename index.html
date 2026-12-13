@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Excel Data Corrector PRO (v2.3.3) — Desktop Spreadsheet Cleaning Utility</title>
+  <title>Excel Data Corrector PRO (v0.5) — Desktop Spreadsheet Cleaning Utility</title>
   <meta name="description" content="Clean, standardize, and repair messy Excel (.xlsx, .xls) and CSV spreadsheets offline on Windows in seconds with Excel Data Corrector PRO." />
 
   <!-- Google Fonts: Inter & JetBrains Mono -->
@@ -92,7 +92,8 @@
         </button>
 
         <!-- Primary CTA -->
-        <a href="#download"
+        <a href="https://github.com/ahmedEXE2013/EDC_0.5/releases/download/EDC/ExcelDataCorrectorPRO_Setup.exe"
+          download="ExcelDataCorrectorPRO_Setup.exe"
           class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-[#2563EB] hover:bg-[#1D4ED8] text-white shadow-sm transition-colors">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"></path>
@@ -121,7 +122,8 @@
 
       <!-- Action Buttons -->
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
-        <a href="#download"
+        <a href="https://github.com/ahmedEXE2013/EDC_0.5/releases/download/EDC/ExcelDataCorrectorPRO_Setup.exe"
+          download="ExcelDataCorrectorPRO_Setup.exe"
           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-bold text-sm sm:text-base shadow-md transition-all">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"></path>
@@ -259,7 +261,8 @@
           </div>
 
           <div class="mt-8 pt-6 border-t border-[#DBEAFE] dark:border-[#334155]">
-            <a href="#download"
+            <a href="https://github.com/ahmedEXE2013/EDC_0.5/releases/download/EDC/ExcelDataCorrectorPRO_Setup.exe"
+              download="ExcelDataCorrectorPRO_Setup.exe"
               class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#EFF6FF] dark:bg-[#0F172A] hover:bg-[#DBEAFE] dark:hover:bg-[#334155] text-[#1D4ED8] dark:text-[#60A5FA] border border-[#2563EB] font-bold text-sm transition-colors">
               Download Free Version
             </a>
@@ -399,13 +402,15 @@
       </p>
 
       <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-        <button id="btn-download-setup" type="button"
+        <a id="btn-download-setup"
+          href="https://github.com/ahmedEXE2013/EDC_0.5/releases/download/EDC/ExcelDataCorrectorPRO_Setup.exe"
+          download="ExcelDataCorrectorPRO_Setup.exe"
           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-bold text-sm sm:text-base shadow-md transition-colors">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"></path>
           </svg>
-          <span>Download ExcelDataCorrectorPRO_Setup.exe</span>
-        </button>
+          <span>Download ExcelDataCorrectorPRO_Setup.exe (36 MB)</span>
+        </a>
       </div>
       <p class="mt-3 text-xs font-mono text-[#64748B] dark:text-[#94A3B8]">
         Requires Windows 10 / Windows 11 (64-bit) • Microsoft Excel optional (required only for Live Excel Sync)
@@ -666,12 +671,6 @@
         showToast('Support email: exceldatapro.1@gmail.com');
       }
       document.body.removeChild(tempInput);
-    });
-
-    // --- 6. Download Button Feedback ---
-    const downloadBtn = document.getElementById('btn-download-setup');
-    downloadBtn.addEventListener('click', () => {
-      showToast('Link your hosted ExcelDataCorrectorPRO_Setup.exe URL to start direct download.');
     });
   </script>
 </body>
